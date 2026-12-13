@@ -70,5 +70,4 @@ Supervised_Learning_Practical/
 ---
 
 ## 🎥 Video Walkthrough
-
-- *Video link to be added here.*
+https://drive.google.com/file/d/1ZceGmiLZ7SVKP0iJnBaOXuRTepW-KAb4/view?usp=sharing
